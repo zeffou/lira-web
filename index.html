@@ -3,14 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LIRA — Audiobook &amp; EPUB Player</title>
-  <meta name="description" content="LIRA is a calm audiobook and ebook player for books you already own. Import MP3, M4B, and EPUB files. Listen offline with sleep timer, bookmarks, and on-device transcripts.">
+  <title>LIRA — Free Audiobook &amp; EPUB Player for iPhone</title>
+  <meta name="description" content="LIRA is a calm audiobook and ebook player for books you already own. Import MP3, M4B, and EPUB files. Free, no account, no ads. Listen offline, read with illustrations, or have ebooks read aloud.">
   <link rel="canonical" href="https://zeffou.github.io/lira-web/">
   <meta name="theme-color" content="#fefefc">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:site_name" content="LIRA">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LIRA — Free Audiobook & EPUB Player">
+  <meta property="og:description" content="Free audiobook and EPUB player for iPhone. No account, no ads. Import your books, listen offline, and have ebooks read aloud.">
+  <meta property="og:url" content="https://zeffou.github.io/lira-web/">
+  <meta property="og:image" content="https://zeffou.github.io/lira-web/assets/lira-icon-512.png">
+  <meta property="og:image:alt" content="LIRA app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="LIRA — Free Audiobook & EPUB Player">
+  <meta name="twitter:description" content="Free audiobook and EPUB player for iPhone. No account, no ads. Import your books, listen offline, and have ebooks read aloud.">
+  <meta name="twitter:image" content="https://zeffou.github.io/lira-web/assets/lira-icon-512.png">
+  <meta name="apple-itunes-app" content="app-id=6799075337">
   <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://zeffou.github.io/lira-web/#organization",
+        "name": "LIRA",
+        "url": "https://zeffou.github.io/lira-web/",
+        "logo": "https://zeffou.github.io/lira-web/assets/lira-icon-512.png",
+        "email": "tumba.miller@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://zeffou.github.io/lira-web/#website",
+        "url": "https://zeffou.github.io/lira-web/",
+        "name": "LIRA",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://zeffou.github.io/lira-web/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "LIRA: Audiobook & EPUB Player",
+        "operatingSystem": "iOS",
+        "applicationCategory": "BookApplication",
+        "url": "https://apps.apple.com/app/id6799075337",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free audiobook and EPUB player. Import your books, listen offline, and have ebooks read aloud. No account, no ads."
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,7 +87,8 @@
       <div class="shell">
         <p class="eyebrow">Audiobook &amp; EPUB player</p>
         <h1>Your books, on your device.</h1>
-        <p class="lede">Import the audiobooks and EPUBs you already own. Resume where you left off, follow along with on-device transcripts, and keep your library on your iPhone.</p>
+        <p class="lede">Import the audiobooks and EPUBs you already own. Free, with no account and no ads. Resume where you left off, have ebooks read aloud, and keep your library on your iPhone.</p>
+        <div class="actions" style="margin-top:1.5rem"><a class="btn" href="https://apps.apple.com/app/id6799075337">Download on the App Store</a></div>
       </div>
     </section>
 
@@ -64,7 +113,7 @@
           <article>
             <span>03</span>
             <h3>Follow along</h3>
-            <p>Optional on-device transcripts so the words can sit under the voice while you listen.</p>
+            <p>Open an EPUB and LIRA reads it aloud, highlighting each line as it goes.</p>
           </article>
         </div>
       </div>
@@ -88,23 +137,23 @@
           </article>
           <article>
             <h3>Reader</h3>
-            <p>Day and night themes, font controls, and text-to-speech when you want the page spoken aloud.</p>
+            <p>Day and night themes, font controls, EPUB illustrations, and read-aloud with Apple’s on-device voice.</p>
           </article>
           <article>
-            <h3>Transcripts</h3>
-            <p>Generate read-along text on device. The first run may download a speech model over Wi‑Fi.</p>
+            <h3>Ambient sounds</h3>
+            <p>Rain and other calm loops under your reading. Discovery downloads keep going in the background.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--sage" id="account">
+    <section class="section section--sage" id="free">
       <div class="shell">
         <div class="account-copy">
-          <p class="eyebrow">Optional account</p>
-          <h2>Sign in with Apple.</h2>
-          <p>Create an optional LIRA profile with Sign in with Apple. Your display name and avatar are stored in Supabase so they can come back if you reinstall or switch devices. Your books, progress, and transcripts stay on the iPhone.</p>
-          <p>You can hide your email with Apple, change your avatar in Settings, or delete the account at any time. See the <a href="privacy.html">Privacy Policy</a> for what is stored and how to remove it.</p>
+          <p class="eyebrow">Free</p>
+          <h2>No account. No ads.</h2>
+          <p>LIRA is free. There is nothing to sign up for, nothing to subscribe to, and no ads. Your books, progress, and bookmarks stay on your iPhone.</p>
+          <p>See the <a href="privacy.html">Privacy Policy</a> for details.</p>
         </div>
       </div>
     </section>
@@ -117,12 +166,6 @@
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Use</a>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="pro">
-      <div class="shell">
-        <p class="note">LIRA may offer an optional Lira Pro subscription through the App Store (monthly or yearly, auto-renewing). Prices are shown before you confirm. Cancel anytime in iOS Settings → [your name] → Subscriptions, or on <a href="https://apps.apple.com/account/subscriptions">Apple’s subscriptions page</a>. Details are in the <a href="terms.html">Terms of Use</a>.</p>
       </div>
     </section>
   </main>
@@ -144,7 +187,7 @@
         </div>
         <div>
           <h3>Legal</h3>
-          <p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html">Terms of Use</a><br><a href="sources.html">Sources</a><br><a href="app-ads.txt">App ads.txt</a></p>
+          <p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html">Terms of Use</a><br><a href="sources.html">Sources</a></p>
         </div>
       </div>
       <div class="site-footer__bottom">
@@ -153,7 +196,6 @@
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Use</a>
           <a href="support.html">Support</a>
-          <a href="app-ads.txt">App ads.txt</a>
         </div>
       </div>
     </div>
