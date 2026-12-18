@@ -26,7 +26,7 @@
   <meta name="twitter:description" content="Free audiobook and EPUB player for iPhone. No account, no ads. Import your books, listen offline, and have ebooks read aloud.">
   <meta name="twitter:image" content="https://zeffou.github.io/lira-web/assets/lira-icon-512.png">
   <meta name="apple-itunes-app" content="app-id=6799075337">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/site.css?v=2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,11 +84,17 @@
 
   <main id="main">
     <section class="hero">
-      <div class="shell">
-        <p class="eyebrow">Audiobook &amp; EPUB player</p>
-        <h1>Your books, on your device.</h1>
-        <p class="lede">Import the audiobooks and EPUBs you already own. Free, with no account and no ads. Resume where you left off, have ebooks read aloud, and keep your library on your iPhone.</p>
-        <div class="actions" style="margin-top:1.5rem"><a class="btn" href="https://apps.apple.com/app/id6799075337">Download on the App Store</a></div>
+      <div class="shell hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Audiobook &amp; EPUB player</p>
+          <h1>Your books, on your device.</h1>
+          <p class="lede">Import the audiobooks and EPUBs you already own. Free, with no account and no ads. Resume where you left off, have ebooks read aloud, and keep your library on your iPhone.</p>
+          <div class="actions" style="margin-top:1.5rem"><a class="btn" href="https://apps.apple.com/app/id6799075337">Download on the App Store</a></div>
+        </div>
+        <figure class="hero__phones">
+          <span class="screen screen--back"><picture><source type="image/avif" srcset="assets/screens/player-480.avif 480w, assets/screens/player-960.avif 960w" sizes="(max-width: 860px) 45vw, 240px"><img src="assets/screens/player-960.webp" srcset="assets/screens/player-480.webp 480w, assets/screens/player-960.webp 960w" sizes="(max-width: 860px) 45vw, 240px" width="960" height="2086" alt="The LIRA player with cover art, speed, sleep timer and AirPlay" fetchpriority="high"></picture></span>
+          <span class="screen screen--front"><picture><source type="image/avif" srcset="assets/screens/library-480.avif 480w, assets/screens/library-960.avif 960w" sizes="(max-width: 860px) 50vw, 280px"><img src="assets/screens/library-960.webp" srcset="assets/screens/library-480.webp 480w, assets/screens/library-960.webp 960w" sizes="(max-width: 860px) 50vw, 280px" width="960" height="2086" alt="The LIRA library with six classic books as a grid" fetchpriority="high"></picture></span>
+        </figure>
       </div>
     </section>
 
@@ -101,16 +107,19 @@
         </div>
         <div class="steps">
           <article>
+            <span class="screen"><picture><source type="image/avif" srcset="assets/screens/audiobooks-480.avif 480w, assets/screens/audiobooks-960.avif 960w" sizes="(max-width: 800px) 60vw, 300px"><img src="assets/screens/audiobooks-960.webp" srcset="assets/screens/audiobooks-480.webp 480w, assets/screens/audiobooks-960.webp 960w" sizes="(max-width: 800px) 60vw, 300px" width="960" height="2086" alt="Discover: public-domain audiobooks from LibriVox with genre filters" loading="lazy" decoding="async"></picture></span>
             <span>01</span>
             <h3>Import</h3>
             <p>Add your own files, or browse public-domain titles from LibriVox, Gutenberg, and Open Library.</p>
           </article>
           <article>
+            <span class="screen"><picture><source type="image/avif" srcset="assets/screens/detail-480.avif 480w, assets/screens/detail-960.avif 960w" sizes="(max-width: 800px) 60vw, 300px"><img src="assets/screens/detail-960.webp" srcset="assets/screens/detail-480.webp 480w, assets/screens/detail-960.webp 960w" sizes="(max-width: 800px) 60vw, 300px" width="960" height="2086" alt="A book page with a sample to listen to before downloading" loading="lazy" decoding="async"></picture></span>
             <span>02</span>
             <h3>Listen</h3>
             <p>Speed, skip, sleep timer, and lock-screen controls — with the cover front and center.</p>
           </article>
           <article>
+            <span class="screen"><picture><source type="image/avif" srcset="assets/screens/reader-480.avif 480w, assets/screens/reader-960.avif 960w" sizes="(max-width: 800px) 60vw, 300px"><img src="assets/screens/reader-960.webp" srcset="assets/screens/reader-480.webp 480w, assets/screens/reader-960.webp 960w" sizes="(max-width: 800px) 60vw, 300px" width="960" height="2086" alt="The reader highlighting the paragraph being read aloud" loading="lazy" decoding="async"></picture></span>
             <span>03</span>
             <h3>Follow along</h3>
             <p>Open an EPUB and LIRA reads it aloud, highlighting each line as it goes.</p>
@@ -126,6 +135,11 @@
           <h2>Built for books you own.</h2>
           <p>A calm player — listen, read, and keep everything local.</p>
         </div>
+        <div class="feature-split">
+        <figure class="feature-shot">
+          <span class="screen"><picture><source type="image/avif" srcset="assets/screens/reader-settings-480.avif 480w, assets/screens/reader-settings-960.avif 960w" sizes="(max-width: 800px) 70vw, 320px"><img src="assets/screens/reader-settings-960.webp" srcset="assets/screens/reader-settings-480.webp 480w, assets/screens/reader-settings-960.webp 960w" sizes="(max-width: 800px) 70vw, 320px" width="960" height="2086" alt="Reader settings with day and night modes, fonts and six themes" loading="lazy" decoding="async"></picture></span>
+          <figcaption>Day, night, fonts and six reading themes.</figcaption>
+        </figure>
         <div class="feature-list">
           <article>
             <h3>Library</h3>
@@ -143,6 +157,7 @@
             <h3>Ambient sounds</h3>
             <p>Rain and other calm loops under your reading. Discovery downloads keep going in the background.</p>
           </article>
+        </div>
         </div>
       </div>
     </section>
